@@ -1,65 +1,25 @@
-# Restaurant Website
+# React Restaurant
 
-## 📌 Overview
-A modern and responsive restaurant website built using **ReactJS** and **Tailwind CSS**. The project provides an elegant and user-friendly interface for restaurant businesses to showcase their menu and services.
+Responsive restaurant website.
 
-## 🚀 Features
-- 🍽️ **Dynamic Menu** - Display a list of restaurant dishes with images, prices, and descriptions.
-- 📱 **Responsive Design** - Fully optimized for mobile, tablet, and desktop devices.
-- 🔀 **Smooth Navigation** - Implemented using **React Router** for seamless page transitions.
-- 🎨 **Tailwind CSS Styling** - Fast and efficient styling with Tailwind CSS.
-- 🛠️ **Modular Components** - Reusable and well-structured React components.
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white) ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=flat-square&logo=reactrouter&logoColor=white)
 
-## 🛠️ Technologies Used
-- **ReactJS** ⚛️
-- **Tailwind CSS** 🎨
-- **React Router** 🔀
+## Features
 
-## 📸 Screenshots
-Coming soon... 📷
+- Menu, gallery and reviews
+- About and contact pages with opening hours
 
-## 🔧 Installation & Setup
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/metehannolgun/restaurant-website.git
-   ```
-2. Navigate to the project folder:
-   ```bash
-   cd restaurant-website
-   ```
-3. Install dependencies:
-   ```bash
-   npm install
-   ```
-4. Start the development server:
-   ```bash
-   npm start
-   ```
-5. Open in the browser:
-   ```
-   http://localhost:3000
-   ```
+## Getting started
 
-## 📌 Project Structure
-```
-restaurant-website/
-│-- src/
-│   │-- components/       # Reusable UI components
-│   │-- pages/            # Page components
-│   │-- assets/           # Images and other assets
-│   │-- App.js            # Main App component
-│   │-- index.js          # Entry point
-│-- public/
-│-- package.json
-│-- README.md
+```bash
+git clone https://github.com/metehannolgun/restaurant-website.git
+cd restaurant-website
+npm install
+npm run dev
 ```
 
-## 🤝 Contribution
-Feel free to fork this repository and submit a pull request if you want to contribute! Any feedback or suggestions are always welcome. 😊
-
-## 📜 License
-This project is open-source and available under the **MIT License**.
+Contact details and reviews are sample content.
 
 ---
-🚀 Happy Coding! 🎉
 
+Built by [Metehan Olgun](https://github.com/metehannolgun)
